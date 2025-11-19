@@ -1,0 +1,507 @@
+/* ======================================================
+   Mhluri's Hair Salon - Complete Stylesheet
+====================================================== */
+
+/* ---------- 1. Global Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fdf6f0;
+  padding-top: 120px; /* Space for fixed header */
+}
+
+/* ---------- 2. Header & Navigation (Fixed) ---------- */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #3e2c2c;
+  color: #fff;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  padding: 10px 0;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+header nav {
+  display: flex;
+  justify-content: center; /* Center the menu */
+  gap: 20px;               /* Space between links */
+  flex-wrap: wrap;          /* Wrap on smaller screens */
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 15px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+header nav a:hover,
+header nav a:focus {
+  background-color: #f5d276;
+  color: #3e2c2c;
+}
+
+/* ---------- 3. Hero Section ---------- */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  background-color: rgba(0,0,0,0.4);
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.hero-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+}
+
+/* ---------- 4. Content Section ---------- */
+.content {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.content h2 {
+  font-size: 2rem;
+  color: #3e2c2c;
+  margin-bottom: 20px;
+}
+
+.content p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ---------- 5. Footer ---------- */
+footer {
+  background-color: #3e2c2c;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* ---------- 7. Photo Layouts ---------- */
+/* Team Section */
+.team-section {
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.team-section h2 {
+  text-align: center;
+  color: #3e2c2c;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-member {
+  text-align: center;
+  background-color: #fdf6f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+}
+
+.team-member img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.team-member h3 {
+  color: #3e2c2c;
+  margin-bottom: 10px;
+}
+
+.team-member p {
+  color: #666;
+}
+
+/* Services Section */
+.services-hero {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  overflow: hidden;
+}
+
+.services-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.services-hero .hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  background-color: rgba(0,0,0,0.4);
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.services-hero .hero-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.services-hero .hero-text p {
+  font-size: 1.2rem;
+}
+
+.services-content {
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.services-content h2 {
+  text-align: center;
+  color: #3e2c2c;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-card {
+  text-align: center;
+  background-color: #fdf6f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #3e2c2c;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #666;
+}
+
+/* Contact Hero */
+.contact-hero {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  overflow: hidden;
+}
+
+.contact-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.contact-hero .hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  background-color: rgba(0,0,0,0.4);
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.contact-hero .hero-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.contact-hero .hero-text p {
+  font-size: 1.2rem;
+}
+
+.contact-info {
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.contact-info h2 {
+  text-align: center;
+  color: #3e2c2c;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  text-align: center;
+  background-color: #fdf6f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-card h3 {
+  color: #3e2c2c;
+  margin-bottom: 10px;
+}
+
+.contact-card p {
+  color: #666;
+}
+
+/* Enquiry Section */
+.enquiry-section {
+  padding: 50px 20px;
+  background-color: #fdf6f0;
+}
+
+.enquiry-section h2 {
+  text-align: center;
+  color: #3e2c2c;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+.enquiry-intro {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.enquiry-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.enquiry-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #3e2c2c;
+}
+
+.enquiry-form input,
+.enquiry-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.enquiry-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3e2c2c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.enquiry-form button:hover {
+  background-color: #f5d276;
+  color: #3e2c2c;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+/* About Content */
+.about-content {
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.about-content h2 {
+  color: #3e2c2c;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.why-choose {
+  list-style: none;
+  padding: 0;
+}
+
+.why-choose li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.why-choose li:last-child {
+  border-bottom: none;
+}
+
+/* ---------- 6. Responsive Design ---------- */
+/* Large Desktops */
+@media (max-width: 1200px) {
+  .hero-text h2 {
+    font-size: 2.5rem;
+  }
+
+  .hero-text p {
+    font-size: 1.1rem;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-text h2 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .content {
+    padding: 30px 15px;
+  }
+
+  .content h2 {
+    font-size: 1.8rem;
+  }
+
+  .content p {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header nav a {
+    padding: 8px 0;
+  }
+
+  .hero-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero-text p {
+    font-size: 0.9rem;
+  }
+
+  .content {
+    padding: 20px 10px;
+  }
+
+  .content h2 {
+    font-size: 1.5rem;
+  }
+
+  .content p {
+    font-size: 0.95rem;
+  }
+}

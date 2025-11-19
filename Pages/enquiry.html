@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquiry - Mhluri's Hair Salon</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Mhluri's Hair Salon</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="enquiry.html">Enquiry</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Enquiry Form Section -->
+  <section class="enquiry-section">
+    <div class="container">
+      <h2>Contact Us for Enquiries</h2>
+      <p class="enquiry-intro">We’d love to hear from you! Please fill out the form below and we’ll get back to you as soon as possible.</p>
+
+      <form id="enquiryForm" action="#" method="post" class="enquiry-form">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name">
+        <div class="error" id="nameError"></div>
+
+        <label for="email">Email Address</label>
+        <input type="text" id="email" name="email" placeholder="Your email address">
+        <div class="error" id="emailError"></div>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Write your message here..."></textarea>
+        <div class="error" id="messageError"></div>
+
+        <button type="submit">Submit Enquiry</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mhluri’s Hair Salon</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
